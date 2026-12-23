@@ -12,6 +12,7 @@
   "capturas": [
     "assets/capturas/captura_1_menu.png",
     "assets/capturas/captura_2_partida.png",
+    "assets/capturas/captura_7_tutorial.png",
     "assets/capturas/captura_3_modos.png",
     "assets/capturas/captura_4_temas.png",
     "assets/capturas/captura_5_rgb.png",
@@ -24,6 +25,24 @@
     "tiempo_respuesta": "48 horas hábiles",
     "faq": [
       {
+        "pregunta": "¿Por qué no se unen dos bloques?",
+        "respuesta": "Tienen que tener el mismo número y colores compatibles. Una amalgama (bloque a cuadros) solo se une con el color mezclado que le falta, con otra amalgama igual o con un Blanco.",
+        "pregunta_en": "Why won't two blocks merge?",
+        "respuesta_en": "They need the same number and compatible colors. An amalgam (checkered block) only merges with the mixed color it is missing, with an identical amalgam or with White."
+      },
+      {
+        "pregunta": "¿Qué color le falta a una amalgama?",
+        "respuesta": "El que no ves en ella, entre amarillo, magenta y cian. Amarillo y magenta necesita cian; amarillo y cian, magenta; magenta y cian, amarillo.",
+        "pregunta_en": "Which color is an amalgam missing?",
+        "respuesta_en": "The one you don't see in it, out of yellow, magenta and cyan. Yellow and magenta needs cyan; yellow and cyan needs magenta; magenta and cyan needs yellow."
+      },
+      {
+        "pregunta": "¿Puedo repetir el tutorial?",
+        "respuesta": "Sí, desde «Cómo jugar» en el menú principal. En «RGB cromático» tienes además un mezclador para probar combinaciones.",
+        "pregunta_en": "Can I replay the tutorial?",
+        "respuesta_en": "Yes, from “How to play” on the main menu. “RGB Chromatic” also has a mixer to try out combinations."
+      },
+      {
         "pregunta": "¿Cómo quito los anuncios?",
         "respuesta": "Con la compra única «Chromatic Premium» desde el botón dorado del menú principal. La compra se restaura sola al reinstalar o cambiar de móvil.",
         "pregunta_en": "How do I remove ads?",
@@ -31,9 +50,9 @@
       },
       {
         "pregunta": "¿Perderé mi partida si desinstalo el juego?",
-        "respuesta": "La partida y los ajustes se guardan solo en tu dispositivo; al desinstalar se eliminan. Tus récords online siguen en tu cuenta de Google Play Games.",
+        "respuesta": "La partida, los ajustes, el nivel y los temas desbloqueados se guardan solo en tu dispositivo; al desinstalar se eliminan. Tus récords online siguen en tu cuenta de Google Play Games.",
         "pregunta_en": "Will I lose my game if I uninstall?",
-        "respuesta_en": "The game and settings are saved only on your device; uninstalling deletes them. Your online records stay in your Google Play Games account."
+        "respuesta_en": "Your current game, settings, level and unlocked themes are saved only on your device; uninstalling deletes them. Your online records stay in your Google Play Games account."
       }
     ],
     "nombre": "AlexVentor",

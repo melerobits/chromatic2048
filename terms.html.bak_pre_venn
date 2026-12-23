@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07070d">
+<title>Terms of Service — Chromatic 2048</title>
+<meta name="description" content="Chromatic 2048 Terms of Service: license of use, rules, purchases, advertising and liability.">
+<meta property="og:title" content="Terms of Service — Chromatic 2048"><meta property="og:description" content="Chromatic 2048 Terms of Service: license of use, rules, purchases, advertising and liability."><meta property="og:type" content="website">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=eb044149"><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png?v=eb044149"><link rel="shortcut icon" href="favicon.ico?v=eb044149"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=eb044149">
+<style>@font-face{font-family:'JuegoFuente';src:url('assets/vt323.ttf');font-display:swap}
+:root{--bg:#07070d;--bg2:#0e0e18;--tx:#f2f2f7;--mut:#9a9ab0;--line:rgba(255,255,255,.09);
+--a1:#ff3b3b;--a2:#3bff5e;--a3:#3b6bff;--font:'JuegoFuente',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+body{font-size:1.3rem}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:var(--font);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(1080px,100%);margin:0 auto;padding:0 24px}
+nav{position:fixed;inset:0 0 auto 0;z-index:20;background:linear-gradient(#07070dcc,#07070d00);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+nav b{letter-spacing:.14em;text-transform:uppercase;font-size:.85rem}
+nav .links{display:flex;gap:22px;font-size:.78rem;color:var(--mut);flex:1;justify-content:flex-end;align-items:center}
+nav a{text-decoration:none;transition:color .2s}nav a:hover{color:var(--tx)}
+.hero{position:relative;min-height:100vh;display:grid;place-items:center;text-align:center;overflow:hidden;padding:110px 0 70px}
+.hero::before,.hero::after{content:"";position:absolute;inset:0;pointer-events:none}
+.hero::before{background:radial-gradient(circle,var(--a1) 2.4px,transparent 3px) 0 0/18px 18px;-webkit-mask-image:linear-gradient(120deg,#000,transparent 65%);mask-image:linear-gradient(120deg,#000,transparent 65%)}
+.hero::after{background:radial-gradient(circle,var(--a3) 2.4px,transparent 3px) 9px 9px/18px 18px;-webkit-mask-image:linear-gradient(300deg,#000,transparent 65%);mask-image:linear-gradient(300deg,#000,transparent 65%)}
+@keyframes flota{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+.hero .wrap{position:relative;z-index:2}
+.icon{width:clamp(110px,16vw,168px);height:auto;border-radius:22%;image-rendering:pixelated;box-shadow:0 0 0 1px var(--line),0 24px 80px #000a,0 0 70px color-mix(in srgb,var(--a3) 40%,transparent);margin-bottom:34px}
+h1{font-size:clamp(2.6rem,9vw,6.4rem);line-height:1;letter-spacing:.04em;text-transform:uppercase;font-weight:800;
+background:linear-gradient(100deg,var(--a1),var(--a2) 50%,var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 40px #0009)}
+section{padding:96px 0}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);text-transform:uppercase;letter-spacing:.1em;text-align:center;margin-bottom:12px}
+.sub{text-align:center;color:var(--mut);margin-bottom:44px}
+.video{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000 center/cover;box-shadow:0 0 0 1px var(--line),0 30px 90px #000c}
+.video iframe,.video button{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video button{background:linear-gradient(#0000,#0008);cursor:pointer;display:grid;place-items:center;border:0}
+.play{width:92px;height:92px;border-radius:50%;background:#ffffffee;display:grid;place-items:center;transition:transform .2s}
+.video button:hover .play{transform:scale(1.1)}
+.play::after{content:"";border-left:26px solid #07070d;border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:8px}
+.soon{display:grid;place-items:center;aspect-ratio:16/9;border-radius:18px;border:1px dashed #ffffff30;color:var(--mut)}
+.shots{display:flex;gap:16px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}
+.shots img{height:420px;border-radius:14px;border:1px solid var(--line);scroll-snap-align:start}
+.stores{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+.store{display:flex;align-items:center;gap:16px;min-width:240px;padding:16px 26px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
+.store:hover{transform:translateY(-3px);border-color:var(--brand);box-shadow:0 12px 40px color-mix(in srgb,var(--brand) 28%,transparent)}
+.store img{width:34px;height:34px}
+.store small{display:block;color:var(--mut);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.store b{font-size:1.2rem}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--mut);font-size:.88rem}
+footer .wrap{display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap}
+footer div{display:flex;gap:22px}
+.doc{padding:130px 24px 80px;max-width:868px}
+.doc h1{font-size:clamp(1.9rem,5vw,2.8rem);letter-spacing:.03em;margin-bottom:8px}
+.doc .meta{color:var(--mut);margin-bottom:36px}
+.doc h2{text-align:left;font-size:1.25rem;letter-spacing:.02em;text-transform:none;margin:38px 0 10px}
+.doc p,.doc li{color:#d0d0de;margin-bottom:10px}
+.doc ul{padding-left:22px}
+.doc a{color:var(--a2)}
+.doc table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:.93rem}
+.doc th,.doc td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:#d0d0de}
+.doc th{background:var(--bg2);color:var(--tx)}
+details{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:10px 0 0}
+.lang{display:inline-flex;gap:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang{order:3}
+nav .links{order:2}
+.lang a{padding:2px 10px;font-size:.72rem;letter-spacing:.08em}
+.lang a.on{background:var(--a2);color:#07070d;font-weight:700}
+nav .wrap{flex-wrap:wrap;min-height:64px;height:auto;padding-top:8px;padding-bottom:8px;gap:8px 18px}
+html,body{overflow-x:hidden}
+h1,h2,.sub,.doc p,.doc li,.doc td,.doc a,summary{overflow-wrap:anywhere}
+img{max-width:100%}
+@media(max-width:720px){
+body{font-size:0.9rem;line-height:1.7}
+.wrap{padding:0 18px}
+nav{position:relative;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{min-height:0;padding-top:10px;padding-bottom:0;gap:6px 12px}
+nav b{font-size:.8rem;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lang{order:2}
+nav .links{order:3;flex:0 0 100%;justify-content:flex-start;flex-wrap:wrap;gap:0 16px;font-size:.7rem;padding-bottom:8px}
+nav .links a{padding:8px 0}
+.hero{min-height:0;padding:40px 0 56px}
+.icon{width:104px;margin-bottom:24px}
+h1{font-size:clamp(1.5rem,8.2vw,3rem);letter-spacing:.02em}
+section{padding:52px 0}
+h2{font-size:1.15rem;letter-spacing:.06em}
+.sub{margin-bottom:26px;font-size:.95em}
+.video{border-radius:12px}
+.play{width:68px;height:68px}
+.shots{margin:0 -18px;padding:0 18px 12px;gap:12px;scroll-padding:0 18px}
+.shots img{height:min(62vh,440px);width:auto;flex:none}
+.stores{gap:12px}
+.store{min-width:0;width:100%;padding:14px 18px}
+footer{padding:28px 0;font-size:.74rem}
+footer .wrap{flex-direction:column;gap:14px}
+footer div{flex-wrap:wrap;gap:8px 18px}
+.doc{padding:36px 18px 56px}
+.doc h1{font-size:1.25rem;line-height:1.35}
+.doc h2{font-size:.98rem;margin:28px 0 8px;line-height:1.4}
+.doc table,.doc tbody,.doc tr,.doc td{display:block;width:100%}
+.doc tr:first-child{display:none}
+.doc tr{border:1px solid var(--line);border-radius:10px;margin-bottom:12px;background:var(--bg2);overflow:hidden}
+.doc td{border:0;border-bottom:1px solid var(--line);padding:9px 12px}
+.doc tr td:last-child{border-bottom:0}
+.doc td::before{content:attr(data-l);display:block;color:var(--mut);font-size:.72em;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+details{padding:12px 14px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b><a href="index.html" style="text-decoration:none">Chromatic 2048</a></b><span class="lang" role="group" aria-label="Language / Idioma"><a href="terms.html" hreflang="en" lang="en" class=on aria-current=true>EN</a><a href="es/terms.html" hreflang="es" lang="es">ES</a></span>
+<div class="links"><a href="index.html#gameplay">Gameplay</a><a href="index.html#descargas">Download</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete.html">Delete data</a><a href="support.html">Support</a></div></div></nav>
+<main class="wrap doc"><h1>Chromatic 2048 Terms of Service</h1>
+<p class="meta">Last updated: November 10, 2026</p>
+<h2>1. Acceptance of the terms</h2>
+<p>These Terms of Service (“Terms”) govern the use of <b>Chromatic 2048</b> (“the game” or “the app”), offered by <b>AlexVentor</b> (“we”). By downloading, installing or using the game you accept these Terms and our <a href="privacy.html">Privacy Policy</a>. If you do not agree, do not use the game.</p>
+<h2>2. Minimum age</h2>
+<p>You must be at least 13 years old (or the minimum age required by the law of your country) to use the game. If you are a minor, you must have the permission of your parent or legal guardian.</p>
+<h2>3. License to use</h2>
+<p>We grant you a personal, limited, non-exclusive, non-transferable and revocable license to install and use Chromatic 2048 on your devices, solely for personal, non-commercial entertainment, in accordance with these Terms and the rules of the store you downloaded it from.</p>
+<h2>4. Acceptable use</h2>
+<p>You agree not to:</p><ul><li>copy, modify, decompile, reverse engineer or attempt to obtain the source code of the game, except where the law expressly allows it;</li><li>sell, rent, sublicense or redistribute the game or its assets;</li><li>cheat, use bots, emulators for fraudulent purposes, memory-editing tools or any method to alter scores, leaderboards or purchases;</li><li>interfere with the operation of the game or of the third-party services it uses;</li><li>use the game unlawfully or to harass, deceive or harm other people.</li></ul>
+<h2>5. Accounts and leaderboards</h2>
+<p>You are responsible for the security of your account and for the activity carried out with it. Online leaderboards and your player profile are managed through Google Play Games Services and its own terms. We may remove scores or hide profiles that breach these Terms (for example, for cheating).</p>
+<h2>6. In-app purchases</h2>
+<p>The game may offer in-app purchases. Payment, billing and refunds are handled by Google Play Billing and governed by its own terms; we do not receive your payment details. Purchases are linked to your store account and can be restored with the same account. Unless applicable law or the store policy says otherwise, purchases of digital content already delivered are not refundable by us. To request a refund, use the store's procedure.</p>
+<h2>7. Advertising</h2>
+<p>The free version may show ads through Google AdMob. We do not control the content of third-party ads and are not responsible for the products or services they advertise. See the <a href="privacy.html">Privacy Policy</a> to learn how your data is handled in advertising.</p>
+<h2>8. Intellectual property</h2>
+<p>The game, including its code, design, graphics, sounds, music, texts, name and logos, belongs to AlexVentor or its licensors and is protected by intellectual property laws. These Terms do not transfer any ownership rights to you, other than the license of use stated above. Third-party trademarks (stores, platforms) belong to their respective owners.</p>
+<h2>9. Third-party services</h2>
+<p>The game may rely on third-party services (app stores, game services, advertising, etc.). Their use is subject to the terms and policies of those third parties, for which we are not responsible.</p>
+<h2>10. Availability, updates and changes</h2>
+<p>We may update, modify, suspend or discontinue the game or any of its features at any time, with or without prior notice. Some updates may be required to keep playing. We do not guarantee that the game will always be available or error-free.</p>
+<h2>11. Disclaimer of warranties</h2>
+<p>The game is provided “as is” and “as available”, without warranties of any kind, express or implied, to the maximum extent permitted by law. This does not affect any consumer rights that the law grants you and that cannot be waived.</p>
+<h2>12. Limitation of liability</h2>
+<p>To the maximum extent permitted by law, AlexVentor will not be liable for indirect, incidental, special or consequential damages arising from the use of, or inability to use, the game (such as loss of progress or of data saved on your device). Nothing in these Terms limits liability that cannot be excluded by law.</p>
+<h2>13. Termination</h2>
+<p>You can stop using the game at any time by uninstalling it. We may suspend or terminate your access if you breach these Terms. Clauses that by their nature should survive (intellectual property, disclaimer of warranties, limitation of liability) remain in force after termination.</p>
+<h2>14. Governing law</h2>
+<p>These Terms are governed by the law applicable at the developer's place of residence, without prejudice to the consumer protection rules of your country of residence that mandatorily apply to you.</p>
+<h2>15. Changes to the Terms</h2>
+<p>We may modify these Terms. We will publish the current version at this same address with its update date; continued use of the game after the changes means you accept them.</p>
+<h2>16. Contact</h2>
+<p>AlexVentor — <a href="mailto:melerobits@gmail.com">melerobits@gmail.com</a> — <a href="support.html">Support page</a></p>
+</main>
+<footer><div class="wrap"><span>© 2026 AlexVentor. Chromatic 2048.</span>
+<div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="delete.html">Account and data deletion</a><a href="support.html">Support</a></div></div></footer>
+</body></html>
